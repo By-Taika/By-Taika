@@ -1,0 +1,43 @@
+{
+  "takenAt": "2026-12-25",
+  "totals": {
+    "commits": 474,
+    "pullRequests": 112,
+    "merged": 103,
+    "repos": 28
+  },
+  "languages": [
+    {
+      "name": "TypeScript",
+      "size": 296
+    },
+    {
+      "name": "PHP",
+      "size": 78
+    },
+    {
+      "name": "Vue",
+      "size": 38
+    },
+    {
+      "name": "Liquid",
+      "size": 19
+    },
+    {
+      "name": "Dart",
+      "size": 17
+    },
+    {
+      "name": "JavaScript",
+      "size": 15
+    },
+    {
+      "name": "C++",
+      "size": 8
+    },
+    {
+      "name": "HTML",
+      "size": 3
+    }
+  ]
+}

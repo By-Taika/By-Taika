@@ -1,0 +1,160 @@
+{
+  "username": "By-Taika",
+  "name": "SERHAT",
+  "role": "Full-stack developer · web, mobile, games and a bit of hardware",
+  "location": "Türkiye",
+  "avatar": {
+    "file": "avatar.png",
+    "grid": 48,
+    "shades": 7,
+    "contrast": 0.6,
+    "clarity": 3
+  },
+  "about": [
+    {
+      "message": "building: FinOpen, company valuation SaaS for SMEs",
+      "date": "now"
+    },
+    {
+      "message": "shipped: Toplaşın, party games you play on your phones",
+      "date": "Dec 2026"
+    },
+    {
+      "message": "shipped: Kendini Oku, personality tests and horoscopes",
+      "date": "2026"
+    },
+    {
+      "message": "after hours: a Unity horror game, ESP32 gadgets, custom PCBs",
+      "date": "always"
+    },
+    {
+      "message": "joined GitHub as By-Taika",
+      "date": "2025"
+    }
+  ],
+  "stack": [
+    {
+      "name": "TypeScript",
+      "icon": "typescript"
+    },
+    {
+      "name": "PHP",
+      "icon": "php"
+    },
+    {
+      "name": "Laravel",
+      "icon": "laravel"
+    },
+    {
+      "name": "Vue",
+      "icon": "vuedotjs"
+    },
+    {
+      "name": "Next.js",
+      "icon": "nextdotjs"
+    },
+    {
+      "name": "NestJS",
+      "icon": "nestjs"
+    },
+    {
+      "name": "Node.js",
+      "icon": "nodedotjs"
+    },
+    {
+      "name": "PostgreSQL",
+      "icon": "postgresql"
+    },
+    {
+      "name": "React Native",
+      "icon": "react"
+    },
+    {
+      "name": "Expo",
+      "icon": "expo"
+    },
+    {
+      "name": "Flutter",
+      "icon": "flutter"
+    },
+    {
+      "name": "Tauri",
+      "icon": "tauri"
+    },
+    {
+      "name": "Docker",
+      "icon": "docker"
+    },
+    {
+      "name": "Shopify",
+      "icon": "shopify"
+    },
+    {
+      "name": "Unity",
+      "icon": "unity"
+    },
+    {
+      "name": "ESP32",
+      "icon": "espressif"
+    }
+  ],
+  "projects": [
+    {
+      "name": "FinOpen",
+      "url": "https://finopen.tr",
+      "description": "Company valuation platform for Turkish SMEs.",
+      "language": "TypeScript",
+      "tags": [
+        "saas",
+        "valuation",
+        "nestjs"
+      ]
+    },
+    {
+      "name": "Toplaşın",
+      "url": "https://toplasin.com",
+      "description": "Party games for one table: everyone joins from their own phone with a room code.",
+      "language": "TypeScript",
+      "tags": [
+        "expo",
+        "realtime",
+        "game"
+      ]
+    },
+    {
+      "name": "Kendini Oku",
+      "url": "https://kendinioku.com",
+      "description": "Free personality tests, an IQ test and horoscopes, all in Turkish.",
+      "language": "TypeScript",
+      "tags": [
+        "nextjs",
+        "content"
+      ]
+    },
+    {
+      "name": "pb-panel",
+      "url": "https://github.com/By-Taika/pb-panel",
+      "description": "Desktop dashboard for all your local git repos, with multiple GitHub identities.",
+      "language": "TypeScript",
+      "tags": [
+        "tauri",
+        "rust",
+        "desktop"
+      ]
+    }
+  ],
+  "links": [
+    {
+      "label": "GitHub",
+      "handle": "By-Taika",
+      "url": "https://github.com/By-Taika",
+      "icon": "github"
+    },
+    {
+      "label": "Code Crew",
+      "handle": "codecrew.com.tr",
+      "url": "https://codecrew.com.tr",
+      "icon": "line:web"
+    }
+  ]
+}

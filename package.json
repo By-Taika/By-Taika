@@ -1,0 +1,25 @@
+{
+  "name": "by-taika-profile",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Animated SVG cards for the By-Taika GitHub profile README. Based on github.com/BaySthene/BaySthene.",
+  "type": "module",
+  "license": "MIT",
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "avatar": "swift profile/make-avatar.swift",
+    "snapshot": "node profile/snapshot.mjs",
+    "fetch": "node profile/fetch.mjs",
+    "render": "node profile/render.mjs",
+    "check": "node profile/check.mjs",
+    "build": "node profile/fetch.mjs && node profile/render.mjs && node profile/check.mjs",
+    "preview": "node profile/preview.mjs"
+  },
+  "dependencies": {
+    "sharp": "0.35.6",
+    "simple-icons": "16.39.0",
+    "subset-font": "2.10.0"
+  }
+}
